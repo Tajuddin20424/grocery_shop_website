@@ -1,0 +1,164 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+.header {
+    background-color: #343a40;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.header .flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #4caf50;
+    text-decoration: none;
+}
+
+.header .logo span {
+    color: white;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.navbar a:hover {
+    color: #4caf50;
+}
+
+/* Icons Styling */
+.icons {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+}
+
+.icons .fas {
+    transition: color 0.3s ease;
+}
+
+.icons .fas:hover {
+    color: #4caf50;
+}
+
+/* Profile Section */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.profile img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #4caf50;
+}
+
+.profile p {
+    color: white;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Buttons Styling */
+.btn, .option-btn, .delete-btn {
+    display: inline-block;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.btn {
+    background-color: #4caf50;
+}
+
+.btn:hover {
+    background-color: #45a049;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.option-btn {
+    background-color: #007bff;
+}
+
+.option-btn:hover {
+    background-color: #0056b3;
+}
+
+.flex-btn {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header .flex {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .icons {
+        justify-content: center;
+        margin-top: 1rem;
+    }
+
+    .profile {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .flex-btn {
+        justify-content: center;
+    }
+}
